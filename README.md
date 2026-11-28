@@ -15,8 +15,3 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
-
-
-### Responsive Layout Design
-
-The application uses a responsive layout to provide a better experience across different screen sizes. On small screens (below 600px), products are displayed in a single-column list layout. On medium screens (600px to 899px), products are arranged in a two-column grid. On large screens (900px and above), products are displayed in a three-column grid. This layout allows the application to adjust automatically depending on the available screen width while keeping the product cards organized and easy to browse.
